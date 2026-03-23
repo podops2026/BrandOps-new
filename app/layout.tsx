@@ -13,7 +13,7 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
-  title: "Vault Ledger | Financial Intelligence",
+  title: "BrandOps | Financial Intelligence",
   description: "Advanced financial analytics and intelligence platform for POD brands.",
 };
 
@@ -25,7 +25,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="dark">
       <head>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=account_balance,add,analytics,apps,chevron_right,cleaning_services,cloud_upload,dashboard,filter_list,help,horizontal_rule,lightbulb,monitoring,notifications,payments,query_stats,search,show_chart,trending_down,trending_up,upload_file" />
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
       </head>
       <body
         className={`${inter.variable} ${manrope.variable} antialiased bg-background text-on-background`}

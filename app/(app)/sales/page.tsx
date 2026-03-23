@@ -1,6 +1,5 @@
 "use client";
 
-import { TrendingUp, ShoppingCart, Package, Users } from "lucide-react";
 import {
   LineChart,
   Line,
@@ -34,18 +33,18 @@ const topProducts = [
 
 export default function SalesPage() {
   return (
-    <div className="max-w-6xl mx-auto space-y-6">
-      <div className="flex items-center justify-between">
+    <div className="space-y-6">
+      <div className="flex items-center justify-between mb-10">
         <div>
-          <h1 className="text-2xl font-bold text-slate-900 tracking-tight">
+          <h1 className="text-3xl font-bold text-on-surface tracking-tight font-headline">
             Performance de Vendas
           </h1>
-          <p className="text-slate-500 mt-1">
+          <p className="text-on-surface-variant mt-1 text-sm">
             Análise detalhada de pedidos, faturamento e produtos mais vendidos.
           </p>
         </div>
         <div className="flex gap-3">
-          <select className="bg-white border border-slate-300 text-slate-700 text-sm rounded-lg focus:ring-indigo-500 focus:border-indigo-500 block p-2.5">
+          <select className="bg-surface-container border border-outline-variant/20 text-on-surface text-sm rounded focus:ring-secondary/50 focus:border-secondary/50 block p-2.5">
             <option>Últimos 7 dias</option>
             <option>Últimos 30 dias</option>
             <option>Este Mês</option>
@@ -54,60 +53,60 @@ export default function SalesPage() {
       </div>
 
       {/* KPI Cards */}
-      <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
-        <div className="bg-white rounded-xl border border-slate-200 p-6 shadow-sm">
+      <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mb-10">
+        <div className="bg-surface-container p-6 rounded shadow-sm relative overflow-hidden group border border-outline-variant/10">
           <div className="flex items-center justify-between">
-            <p className="text-sm font-medium text-slate-500">Receita Total</p>
-            <div className="p-2 bg-emerald-100 text-emerald-600 rounded-lg">
-              <TrendingUp size={20} />
+            <p className="text-[10px] font-bold text-on-surface-variant uppercase tracking-widest">Receita Total</p>
+            <div className="p-1.5 bg-secondary/10 text-secondary rounded">
+              <span className="material-symbols-outlined text-sm">trending_up</span>
             </div>
           </div>
           <div className="mt-4">
-            <h3 className="text-3xl font-bold text-slate-900">R$ 122.000</h3>
+            <h3 className="text-2xl font-bold text-on-surface font-headline tabular-nums">R$ 122.000</h3>
           </div>
         </div>
 
-        <div className="bg-white rounded-xl border border-slate-200 p-6 shadow-sm">
+        <div className="bg-surface-container p-6 rounded shadow-sm relative overflow-hidden group border border-outline-variant/10">
           <div className="flex items-center justify-between">
-            <p className="text-sm font-medium text-slate-500">Pedidos</p>
-            <div className="p-2 bg-blue-100 text-blue-600 rounded-lg">
-              <ShoppingCart size={20} />
+            <p className="text-[10px] font-bold text-on-surface-variant uppercase tracking-widest">Pedidos</p>
+            <div className="p-1.5 bg-tertiary/10 text-tertiary rounded">
+              <span className="material-symbols-outlined text-sm">shopping_cart</span>
             </div>
           </div>
           <div className="mt-4">
-            <h3 className="text-3xl font-bold text-slate-900">948</h3>
+            <h3 className="text-2xl font-bold text-on-surface font-headline tabular-nums">948</h3>
           </div>
         </div>
 
-        <div className="bg-white rounded-xl border border-slate-200 p-6 shadow-sm">
+        <div className="bg-surface-container p-6 rounded shadow-sm relative overflow-hidden group border border-outline-variant/10">
           <div className="flex items-center justify-between">
-            <p className="text-sm font-medium text-slate-500">Peças Vendidas</p>
-            <div className="p-2 bg-indigo-100 text-indigo-600 rounded-lg">
-              <Package size={20} />
+            <p className="text-[10px] font-bold text-on-surface-variant uppercase tracking-widest">Peças Vendidas</p>
+            <div className="p-1.5 bg-primary/10 text-primary rounded">
+              <span className="material-symbols-outlined text-sm">inventory_2</span>
             </div>
           </div>
           <div className="mt-4">
-            <h3 className="text-3xl font-bold text-slate-900">1.170</h3>
+            <h3 className="text-2xl font-bold text-on-surface font-headline tabular-nums">1.170</h3>
           </div>
         </div>
 
-        <div className="bg-white rounded-xl border border-slate-200 p-6 shadow-sm">
+        <div className="bg-surface-container p-6 rounded shadow-sm relative overflow-hidden group border border-outline-variant/10">
           <div className="flex items-center justify-between">
-            <p className="text-sm font-medium text-slate-500">Ticket Médio</p>
-            <div className="p-2 bg-amber-100 text-amber-600 rounded-lg">
-              <Users size={20} />
+            <p className="text-[10px] font-bold text-on-surface-variant uppercase tracking-widest">Ticket Médio</p>
+            <div className="p-1.5 bg-secondary/10 text-secondary rounded">
+              <span className="material-symbols-outlined text-sm">group</span>
             </div>
           </div>
           <div className="mt-4">
-            <h3 className="text-3xl font-bold text-slate-900">R$ 128,69</h3>
+            <h3 className="text-2xl font-bold text-on-surface font-headline tabular-nums">R$ 128,69</h3>
           </div>
         </div>
       </div>
 
       {/* Charts */}
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-        <div className="bg-white rounded-xl border border-slate-200 p-6 shadow-sm">
-          <h3 className="text-lg font-semibold text-slate-900 mb-6">
+        <div className="bg-surface-container p-8 rounded border border-outline-variant/10">
+          <h3 className="text-lg font-semibold text-on-surface mb-6 font-headline">
             Evolução de Receita e Pedidos
           </h3>
           <div className="h-80">
@@ -119,18 +118,18 @@ export default function SalesPage() {
                 <CartesianGrid
                   strokeDasharray="3 3"
                   vertical={false}
-                  stroke="#e2e8f0"
+                  stroke="#23293c"
                 />
                 <XAxis
                   dataKey="date"
-                  stroke="#94a3b8"
+                  stroke="#6b7a99"
                   fontSize={12}
                   tickLine={false}
                   axisLine={false}
                 />
                 <YAxis
                   yAxisId="left"
-                  stroke="#94a3b8"
+                  stroke="#6b7a99"
                   fontSize={12}
                   tickLine={false}
                   axisLine={false}
@@ -139,46 +138,48 @@ export default function SalesPage() {
                 <YAxis
                   yAxisId="right"
                   orientation="right"
-                  stroke="#94a3b8"
+                  stroke="#6b7a99"
                   fontSize={12}
                   tickLine={false}
                   axisLine={false}
                 />
                 <Tooltip
                   contentStyle={{
-                    borderRadius: "8px",
-                    border: "none",
-                    boxShadow: "0 4px 6px -1px rgb(0 0 0 / 0.1)",
+                    borderRadius: "4px",
+                    border: "1px solid rgba(35, 41, 60, 0.5)",
+                    backgroundColor: "#0c1324",
+                    color: "#bcc7de",
+                    boxShadow: "0 4px 6px -1px rgb(0 0 0 / 0.3)",
                   }}
                 />
-                <Legend />
+                <Legend wrapperStyle={{ fontSize: '12px', color: '#bcc7de' }} />
                 <Line
                   yAxisId="left"
                   type="monotone"
                   dataKey="revenue"
                   name="Receita"
-                  stroke="#10b981"
+                  stroke="#4edea3"
                   strokeWidth={3}
-                  dot={{ r: 4 }}
-                  activeDot={{ r: 6 }}
+                  dot={{ r: 4, fill: "#0c1324", strokeWidth: 2 }}
+                  activeDot={{ r: 6, fill: "#4edea3" }}
                 />
                 <Line
                   yAxisId="right"
                   type="monotone"
                   dataKey="orders"
                   name="Pedidos"
-                  stroke="#3b82f6"
+                  stroke="#f43f5e"
                   strokeWidth={3}
-                  dot={{ r: 4 }}
-                  activeDot={{ r: 6 }}
+                  dot={{ r: 4, fill: "#0c1324", strokeWidth: 2 }}
+                  activeDot={{ r: 6, fill: "#f43f5e" }}
                 />
               </LineChart>
             </ResponsiveContainer>
           </div>
         </div>
 
-        <div className="bg-white rounded-xl border border-slate-200 p-6 shadow-sm">
-          <h3 className="text-lg font-semibold text-slate-900 mb-6">
+        <div className="bg-surface-container p-8 rounded border border-outline-variant/10">
+          <h3 className="text-lg font-semibold text-on-surface mb-6 font-headline">
             Top Produtos (Receita)
           </h3>
           <div className="h-80">
@@ -192,11 +193,11 @@ export default function SalesPage() {
                   strokeDasharray="3 3"
                   horizontal={true}
                   vertical={false}
-                  stroke="#e2e8f0"
+                  stroke="#23293c"
                 />
                 <XAxis
                   type="number"
-                  stroke="#94a3b8"
+                  stroke="#6b7a99"
                   fontSize={12}
                   tickLine={false}
                   axisLine={false}
@@ -205,24 +206,26 @@ export default function SalesPage() {
                 <YAxis
                   dataKey="name"
                   type="category"
-                  stroke="#475569"
+                  stroke="#bcc7de"
                   fontSize={11}
                   tickLine={false}
                   axisLine={false}
                   width={120}
                 />
                 <Tooltip
-                  cursor={{ fill: "#f1f5f9" }}
+                  cursor={{ fill: "#191f31" }}
                   contentStyle={{
-                    borderRadius: "8px",
-                    border: "none",
-                    boxShadow: "0 4px 6px -1px rgb(0 0 0 / 0.1)",
+                    borderRadius: "4px",
+                    border: "1px solid rgba(35, 41, 60, 0.5)",
+                    backgroundColor: "#0c1324",
+                    color: "#bcc7de",
+                    boxShadow: "0 4px 6px -1px rgb(0 0 0 / 0.3)",
                   }}
                   formatter={(value: any) => [`R$ ${value}`, "Receita"]}
                 />
                 <Bar
                   dataKey="revenue"
-                  fill="#6366f1"
+                  fill="#4edea3"
                   radius={[0, 4, 4, 0]}
                   barSize={24}
                 />

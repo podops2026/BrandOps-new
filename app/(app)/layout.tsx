@@ -15,7 +15,7 @@ export default function AppLayout({
               <span className="material-symbols-outlined text-on-secondary text-lg" style={{ fontVariationSettings: "'FILL' 1" }}>account_balance</span>
             </div>
             <div>
-              <h1 className="text-xl font-bold tracking-tight text-[#bcc7de]">Vault Ledger</h1>
+              <h1 className="text-xl font-bold tracking-tight text-[#bcc7de]">BrandOps</h1>
               <p className="text-[10px] uppercase tracking-widest text-on-surface-variant">Financial Intelligence</p>
             </div>
           </div>
@@ -30,25 +30,33 @@ export default function AppLayout({
             <span className="material-symbols-outlined">dashboard</span>
             <span className="text-sm font-medium">Dashboard</span>
           </Link>
-          <Link href="/dre" className="flex items-center gap-3 px-3 py-2 text-[#bcc7de]/60 hover:text-[#bcc7de] hover:bg-[#23293c] transition-colors duration-200">
-            <span className="material-symbols-outlined">analytics</span>
-            <span className="text-sm font-medium">DRE</span>
+          <Link href="/brands" className="flex items-center gap-3 px-3 py-2 text-[#bcc7de]/60 hover:text-[#bcc7de] hover:bg-[#23293c] transition-colors duration-200">
+            <span className="material-symbols-outlined">storefront</span>
+            <span className="text-sm font-medium">Brands</span>
           </Link>
-          <Link href="/media" className="flex items-center gap-3 px-3 py-2 text-[#bcc7de]/60 hover:text-[#bcc7de] hover:bg-[#23293c] transition-colors duration-200">
-            <span className="material-symbols-outlined">query_stats</span>
-            <span className="text-sm font-medium">Performance</span>
+          <Link href="/brain" className="flex items-center gap-3 px-3 py-2 text-[#bcc7de]/60 hover:text-[#bcc7de] hover:bg-[#23293c] transition-colors duration-200">
+            <span className="material-symbols-outlined">psychology</span>
+            <span className="text-sm font-medium">Brand Brain</span>
           </Link>
-          <Link href="/import" className="flex items-center gap-3 px-3 py-2 text-[#bcc7de]/60 hover:text-[#bcc7de] hover:bg-[#23293c] transition-colors duration-200">
-            <span className="material-symbols-outlined">upload_file</span>
-            <span className="text-sm font-medium">Imports</span>
+          <Link href="/assets" className="flex items-center gap-3 px-3 py-2 text-[#bcc7de]/60 hover:text-[#bcc7de] hover:bg-[#23293c] transition-colors duration-200">
+            <span className="material-symbols-outlined">folder_open</span>
+            <span className="text-sm font-medium">Assets</span>
           </Link>
-          <Link href="/sanitization" className="flex items-center gap-3 px-3 py-2 text-[#bcc7de]/60 hover:text-[#bcc7de] hover:bg-[#23293c] transition-colors duration-200">
-            <span className="material-symbols-outlined">cleaning_services</span>
-            <span className="text-sm font-medium">Sanitization</span>
+          <Link href="/pipeline" className="flex items-center gap-3 px-3 py-2 text-[#bcc7de]/60 hover:text-[#bcc7de] hover:bg-[#23293c] transition-colors duration-200">
+            <span className="material-symbols-outlined">view_kanban</span>
+            <span className="text-sm font-medium">Pipeline</span>
           </Link>
-          <Link href="/cmv" className="flex items-center gap-3 px-3 py-2 text-[#bcc7de]/60 hover:text-[#bcc7de] hover:bg-[#23293c] transition-colors duration-200">
-            <span className="material-symbols-outlined">monitoring</span>
-            <span className="text-sm font-medium">CMV</span>
+          <Link href="/products" className="flex items-center gap-3 px-3 py-2 text-[#bcc7de]/60 hover:text-[#bcc7de] hover:bg-[#23293c] transition-colors duration-200">
+            <span className="material-symbols-outlined">inventory_2</span>
+            <span className="text-sm font-medium">Products</span>
+          </Link>
+          <Link href="/sales" className="flex items-center gap-3 px-3 py-2 text-[#bcc7de]/60 hover:text-[#bcc7de] hover:bg-[#23293c] transition-colors duration-200">
+            <span className="material-symbols-outlined">point_of_sale</span>
+            <span className="text-sm font-medium">Sales</span>
+          </Link>
+          <Link href="/campaigns" className="flex items-center gap-3 px-3 py-2 text-[#bcc7de]/60 hover:text-[#bcc7de] hover:bg-[#23293c] transition-colors duration-200">
+            <span className="material-symbols-outlined">campaign</span>
+            <span className="text-sm font-medium">Campaigns</span>
           </Link>
         </nav>
         

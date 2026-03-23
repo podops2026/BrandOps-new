@@ -1,6 +1,14 @@
 import Link from "next/link";
+import { login } from "./actions";
 
-export default function LoginPage() {
+export default async function LoginPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ message: string }>;
+}) {
+  const resolvedSearchParams = await searchParams;
+  const message = resolvedSearchParams.message;
+
   return (
     <div className="min-h-screen bg-[#070d1f] flex flex-col items-center justify-center relative overflow-hidden font-body selection:bg-secondary selection:text-on-secondary">
       {/* Background Textures */}
@@ -16,7 +24,7 @@ export default function LoginPage() {
               <span className="material-symbols-outlined text-on-secondary text-2xl" style={{ fontVariationSettings: "'FILL' 1" }}>account_balance</span>
             </div>
           </div>
-          <h1 className="text-3xl font-bold tracking-tight text-[#bcc7de] font-headline mb-2">Vault Ledger</h1>
+          <h1 className="text-3xl font-bold tracking-tight text-[#bcc7de] font-headline mb-2">BrandOps</h1>
           <p className="text-xs uppercase tracking-[0.2em] text-on-surface-variant font-bold">Financial Intelligence</p>
         </div>
 
@@ -24,19 +32,12 @@ export default function LoginPage() {
           {/* Subtle top border highlight */}
           <div className="absolute top-0 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-secondary/50 to-transparent"></div>
           
-          <form className="space-y-6">
-            <div>
-              <label htmlFor="brandId" className="block text-[10px] font-bold uppercase tracking-widest text-on-surface-variant mb-2">Brand Identifier</label>
-              <div className="relative">
-                <span className="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-lg">storefront</span>
-                <input 
-                  type="text" 
-                  id="brandId" 
-                  className="w-full bg-[#0c1324] border border-outline-variant/30 rounded-md py-3 pl-10 pr-4 text-sm text-on-surface focus:outline-none focus:border-secondary/50 focus:ring-1 focus:ring-secondary/50 transition-all placeholder:text-on-surface-variant/30"
-                  placeholder="e.g. AURA-POD"
-                />
+          <form className="space-y-6" action={login}>
+            {message && (
+              <div className="bg-error/10 border border-error/20 text-error text-xs p-3 rounded-md text-center font-medium">
+                {message}
               </div>
-            </div>
+            )}
 
             <div>
               <label htmlFor="email" className="block text-[10px] font-bold uppercase tracking-widest text-on-surface-variant mb-2">Executive Email</label>
@@ -45,10 +46,13 @@ export default function LoginPage() {
                 <input 
                   type="email" 
                   id="email" 
+                  name="email"
+                  required
                   className="w-full bg-[#0c1324] border border-outline-variant/30 rounded-md py-3 pl-10 pr-4 text-sm text-on-surface focus:outline-none focus:border-secondary/50 focus:ring-1 focus:ring-secondary/50 transition-all placeholder:text-on-surface-variant/30"
                   placeholder="executive@brand.com"
                 />
               </div>
+              <p className="text-[10px] text-on-surface-variant/50 mt-2">Dica: Use "admin@brandops.com" para ver o fluxo de Super Admin.</p>
             </div>
 
             <div>
@@ -61,6 +65,8 @@ export default function LoginPage() {
                 <input 
                   type="password" 
                   id="accessKey" 
+                  name="password"
+                  required
                   className="w-full bg-[#0c1324] border border-outline-variant/30 rounded-md py-3 pl-10 pr-4 text-sm text-on-surface focus:outline-none focus:border-secondary/50 focus:ring-1 focus:ring-secondary/50 transition-all placeholder:text-on-surface-variant/30 font-mono tracking-widest"
                   placeholder="••••••••••••"
                 />
